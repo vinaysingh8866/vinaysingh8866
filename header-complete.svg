@@ -333,7 +333,7 @@
     <!-- Stat 3: Contributions -->
     <g class="stat-box" style="animation-delay: 0.3s" transform="translate(420, 0)">
       <rect x="0" y="0" width="180" height="90" rx="10" fill="#1a1a3e" stroke="#00d4ff" stroke-width="2" opacity="0.8"/>
-      <text x="90" y="50" class="stat-value" text-anchor="middle">8.2k+</text>
+      <text x="90" y="50" class="stat-value" text-anchor="middle">8.5k+</text>
       <text x="90" y="72" class="stat-label" text-anchor="middle">Contributions</text>
     </g>
   </g>
@@ -608,7 +608,7 @@
       <rect class="contrib-cell" x="504" y="60" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.5" style="animation-delay: 2.66s"/>
       <rect class="contrib-cell" x="504" y="75" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.5" style="animation-delay: 2.67s"/>
       <rect class="contrib-cell" x="504" y="90" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 2.68s"/>
-      <rect class="contrib-cell" x="518" y="0" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 2.69s"/>
+      <rect class="contrib-cell" x="518" y="0" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.69s"/>
       <rect class="contrib-cell" x="518" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.70s"/>
       <rect class="contrib-cell" x="518" y="30" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.71s"/>
       <rect class="contrib-cell" x="518" y="45" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.72s"/>
@@ -621,7 +621,7 @@
       <rect class="contrib-cell" x="532" y="45" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 2.79s"/>
       <rect class="contrib-cell" x="532" y="60" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.80s"/>
       <rect class="contrib-cell" x="532" y="75" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 2.81s"/>
-      <rect class="contrib-cell" x="532" y="90" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 2.82s"/>
+      <rect class="contrib-cell" x="532" y="90" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.82s"/>
       <rect class="contrib-cell" x="546" y="0" width="12" height="12" rx="2" fill="#1a1a3e" opacity="1" style="animation-delay: 2.83s"/>
       <rect class="contrib-cell" x="546" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.84s"/>
       <rect class="contrib-cell" x="546" y="30" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.5" style="animation-delay: 2.85s"/>
@@ -634,7 +634,7 @@
       <rect class="contrib-cell" x="560" y="30" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 2.92s"/>
       <rect class="contrib-cell" x="560" y="45" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 2.93s"/>
       <rect class="contrib-cell" x="560" y="60" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 2.94s"/>
-      <rect class="contrib-cell" x="560" y="75" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 2.95s"/>
+      <rect class="contrib-cell" x="560" y="75" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.95s"/>
       <rect class="contrib-cell" x="560" y="90" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.96s"/>
       <rect class="contrib-cell" x="574" y="0" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 2.97s"/>
       <rect class="contrib-cell" x="574" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 2.98s"/>
@@ -696,17 +696,18 @@
       <rect class="contrib-cell" x="686" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.54s"/>
       <rect class="contrib-cell" x="686" y="30" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.55s"/>
       <rect class="contrib-cell" x="686" y="45" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 3.56s"/>
-      <rect class="contrib-cell" x="686" y="60" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 3.57s"/>
-      <rect class="contrib-cell" x="686" y="75" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.5" style="animation-delay: 3.58s"/>
+      <rect class="contrib-cell" x="686" y="60" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 3.57s"/>
+      <rect class="contrib-cell" x="686" y="75" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 3.58s"/>
       <rect class="contrib-cell" x="686" y="90" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 3.59s"/>
       <rect class="contrib-cell" x="700" y="0" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 3.60s"/>
-      <rect class="contrib-cell" x="700" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 3.61s"/>
+      <rect class="contrib-cell" x="700" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.61s"/>
       <rect class="contrib-cell" x="700" y="30" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.62s"/>
       <rect class="contrib-cell" x="700" y="45" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.63s"/>
-      <rect class="contrib-cell" x="700" y="60" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 3.64s"/>
-      <rect class="contrib-cell" x="700" y="75" width="12" height="12" rx="2" fill="#1a1a3e" opacity="1" style="animation-delay: 3.65s"/>
+      <rect class="contrib-cell" x="700" y="60" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.64s"/>
+      <rect class="contrib-cell" x="700" y="75" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 3.65s"/>
       <rect class="contrib-cell" x="700" y="90" width="12" height="12" rx="2" fill="#0d3d56" opacity="1" style="animation-delay: 3.66s"/>
-      <rect class="contrib-cell" x="714" y="0" width="12" height="12" rx="2" fill="#00d4ff" opacity="0.8" style="animation-delay: 3.67s"/>
+      <rect class="contrib-cell" x="714" y="0" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.67s"/>
+      <rect class="contrib-cell" x="714" y="15" width="12" height="12" rx="2" fill="#00d4ff" opacity="1" style="animation-delay: 3.68s"/>
     </g>
   </g>
 
